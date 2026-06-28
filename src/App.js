@@ -1,5 +1,5 @@
 import React from 'react';
-import {Routes, Route} from 'react-router-dom';
+import {Routes, Route, HashRouter} from 'react-router-dom';
 import {ThemeProvider} from 'styled-components';
 import GlobalStyles from './Theme/globalStyles';
 import Theme from './Theme';
@@ -18,7 +18,7 @@ return (
     <div className="App">
       <Header />
       
-
+   
       <Routes>
 
       <Route path="/" element={<Home></Home>}></Route>
@@ -27,6 +27,7 @@ return (
      
 
       </Routes>
+  
 
       <Footer></Footer>
     </div>

@@ -27,8 +27,13 @@
     "start": "react-scripts --max-old-space-size=8192 start",
     "build": "react-scripts --max-old-space-size=8192 build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+     "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
   },
+  "homepage": "https://TU_USUARIO.github.io/TU_REPO",
+
+
   "proxy": "https://api.coingecko.com",
   "eslintConfig": {
     "extends": [
@@ -50,6 +55,7 @@
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
+    "gh-pages": "^6.3.0",
     "redux-mock-store": "^1.5.5"
   }
 }
